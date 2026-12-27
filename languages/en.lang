@@ -124,13 +124,13 @@ users.alreadyExists=❌ 『 𝗘𝗥𝗥𝗢𝗥 』 ➤ 𝗨𝘀𝗲𝗿 𝗮�
 # ╚══════════════════════════════════════════════╝
 handleCommand.userBanned=╭─────────────╮\n│ 🚫𝗬𝗢𝗨  𝗕𝗔𝗡𝗡𝗘𝗗 \n╰─────────────╯
 handleCommand.threadBanned=╭────────────────╮\n  🚫 𝗚𝗥𝗢𝗨𝗣 𝗕𝗔𝗡𝗡𝗘𝗗 \n╰────────────────╯
-handleCommand.commandNotExist=╭──────────────╮\n│ ⚠️ 𝗪𝗥𝗢𝗡𝗚 𝗖𝗠𝗗 \n╰──────────────╯\nএই কমান্ড আমার সিস্টেমে নেই 🤦‍♂️\n✅ সঠিক কমান্ড দাও, বেবি 🎀
+handleCommand.commandNotExist=╭──────────────╮\n│ ⚠️ 𝗪𝗥𝗢𝗡𝗚 𝗖𝗠𝗗 \n╰──────────────╯\nএই কমান্ড আমার সিস্টেমে নেই 🤦‍♂️\n✅ সঠিক কমান্ড দাও, বেবি 💅
 handleCommand.commandThreadBanned=╭───────────────╮\n│ ✅ 𝗖𝗢𝗥𝗥𝗘𝗖𝗧 𝗖𝗠𝗗 \n╰───────────────╯\n✅ সঠিক কমান্ড: "%1"
 handleCommand.commandUserBanned=𝗬𝗼𝘂 𝗮𝗿𝗲 𝘂𝗻𝗮𝗯𝗹𝗲 𝘁𝗼 𝘂𝘀𝗲 𝗰𝗼𝗺𝗺𝗮𝗻𝗱 "%1"
-handleCommand.threadNotAllowNSFW=╭─ 🔒 『 𝗗𝗘𝗡𝗜𝗘𝗗 』 ─╮\n│ 𝗧𝗵𝗶𝘀 𝗖𝗼𝗺𝗺𝗻𝗱 𝗢𝗻𝗹𝘆 𝘂𝘀𝗲 𝗕𝗼𝘀𝘀 𝗠𝗥 𝗝𝗨𝗪𝗘𝗟\n╰────────────────╯
+handleCommand.threadNotAllowNSFW=╭─ 🔒 『 𝗗𝗘𝗡𝗜𝗘𝗗 』 ─╮\n│ 𝗧𝗵𝗶𝘀 𝗖𝗼𝗺𝗺𝗻𝗱 𝗢𝗻𝗹𝘆 𝘂𝘀𝗲 𝗕𝗼𝘀𝘀 𝗦𝗜𝗔𝗠 𝗔𝗛𝗠𝗘𝗗 𝗦𝗔𝗔𝗡\n╰────────────────╯
 handleCommand.cantGetInfoThread=❌ 『 𝗘𝗥𝗥𝗢𝗥 』 ➤ 𝗖𝗮𝗻'𝘁 𝗴𝗲𝘁 𝘆𝗼𝘂𝗿 𝘁𝗵𝗿𝗲𝗮𝗱'𝘀 𝗶𝗻𝗳𝗼, 𝗲𝗿𝗿𝗼𝗿: %1
 handleCommand.cantGetUserInfo=❌ 『 𝗘𝗥𝗥𝗢𝗥 』 ➤ 𝗖𝗮𝗻'𝘁 𝗴𝗲𝘁 𝘂𝘀𝗲𝗿'𝘀 𝗶𝗻𝗳𝗼, 𝗲𝗿𝗿𝗼𝗿: %1
-handleCommand.permssionNotEnough=╭──────────────╮\n  🚫 𝗔𝗖𝗖𝗘𝗦𝗦 𝗗𝗘𝗡𝗜𝗘𝗗 \n╰──────────────╯\n👤 %1, এটা কমান্ড শুধু আমার বস  🐸\n👑 乛 M𝆠፝֟R ཐི༏ཋྀ JU𝆠፝֟W𝆠፝֟ELꜛཐི༏ཋྀ࿐ ব্যাবহার করতে পারবে🎀🙌
+handleCommand.permssionNotEnough=╭──────────────╮\n  🚫 𝗔𝗖𝗖𝗘𝗦𝗦 𝗗𝗘𝗡𝗜𝗘𝗗 \n╰──────────────╯\n👤 %1, এটা কমান্ড শুধু আমার বস  🥀💅\n💅𝗘𝗡𝗬𝗢 𝗦𝗔𝗔𝗡 ব্যাবহার করতে পারবে🥀
 handleCommand.cantSetMessageReaction=❌ 『 𝗘𝗥𝗥𝗢𝗥 』 ➤ 𝗛𝗮𝘃𝗶𝗻𝗴 𝘀𝗼𝗺𝗲 𝘂𝗻𝗲𝘅𝗽𝗲𝗰𝘁𝗲𝗱 𝗲𝗿𝗿𝗼𝗿 𝗮𝘁 setMessageReaction, 𝗲𝗿𝗿𝗼𝗿: %1
 handleCommand.executeCommand=📌 『 𝗟𝗢𝗚 』 ➤ [ %1 ] 𝗖𝗼𝗺𝗺𝗮𝗻𝗱 𝘂𝘀𝗲𝗱: %2 𝗯𝘆 𝘂𝘀𝗲𝗿: %3 𝗮𝘁 𝘁𝗵𝗿𝗲𝗮𝗱: %4 | 𝗔𝗿𝗴𝘀 𝗶𝗻𝗰𝗹𝘂𝗱𝗲𝗱: %5 | 𝗣𝗿𝗼𝗰𝗲𝘀𝘀𝗶𝗻𝗴 𝘁𝗶𝗺𝗲: %6𝗺𝘀
 handleCommand.commandError=❌ 『 𝗘𝗥𝗥𝗢𝗥 』 ➤ 𝗛𝗮𝘃𝗶𝗻𝗴 𝘀𝗼𝗺𝗲 𝘂𝗻𝗲𝘅𝗽𝗲𝗰𝘁𝗲𝗱 𝗲𝗿𝗿𝗼𝗿 𝘄𝗵𝗲𝗻 𝘂𝘀𝗶𝗻𝗴 𝗰𝗼𝗺𝗺𝗮𝗻𝗱 %1, 𝗲𝗿𝗿𝗼𝗿: %2
@@ -138,7 +138,7 @@ handleCommand.wrongSyntax=╭─ 💡 『 𝗨𝗦𝗔𝗚𝗘 』 ─╮\n│ �
 handleCommand.missingArgument=╭─ 💡 『 𝗨𝗦𝗔𝗚𝗘 』 ─╮\n│ 𝗠𝗶𝘀𝘀𝗶𝗻𝗴 𝗿𝗲𝗾𝘂𝗶𝗿𝗲𝗱 𝗮𝗿𝗴𝘂𝗺𝗲𝗻𝘁!\n╰────────────────╯
 handleCommand.cooldown=╭─ ⏳ 『 𝗖𝗢𝗢𝗟𝗗𝗢𝗪𝗡 』 ─╮\n│ 𝗣𝗹𝗲𝗮𝘀𝗲 𝘄𝗮𝗶𝘁 %1 𝘀𝗲𝗰𝗼𝗻𝗱𝘀 𝗯𝗲𝗳𝗼𝗿𝗲 𝘂𝘀𝗶𝗻𝗴 𝘁𝗵𝗶𝘀 𝗰𝗼𝗺𝗺𝗮𝗻𝗱 𝗮𝗴𝗮𝗶𝗻\n╰────────────────╯
 handleCommand.adminOnly=╭─ 🔒 『 𝗗𝗘𝗡𝗜𝗘𝗗 』 ─╮\n│ 𝗧𝗵𝗶𝘀 𝗰𝗼𝗺𝗺𝗮𝗻𝗱 𝗶𝘀 𝗼𝗻𝗹𝘆 𝗳𝗼𝗿 𝗴𝗿𝗼𝘂𝗽 𝗮𝗱𝗺𝗶𝗻𝘀!\n╰────────────────╯
-handleCommand.botAdminOnly=╭─ 🔒 『 𝗗𝗘𝗡𝗜𝗘𝗗 』 ─╮\n│ 𝗧𝗵𝗶𝘀 𝗰𝗼𝗺𝗺𝗮𝗻𝗱 𝗶𝘀 𝗼𝗻𝗹𝘆 𝗳𝗼𝗿 𝗠𝗥 𝗝𝗨𝗪𝗘𝗟!\n╰────────────────╯
+handleCommand.botAdminOnly=╭─ 🔒 『 𝗗𝗘𝗡𝗜𝗘𝗗 』 ─╮\n│ 𝗧𝗵𝗶𝘀 𝗰𝗼𝗺𝗺𝗮𝗻𝗱 𝗶𝘀 𝗼𝗻𝗹𝘆 𝗳𝗼𝗿 𝗦𝗔𝗔𝗡 𝗘𝗫𝗛𝗔𝗨𝗦𝗧𝗘𝗗!\n╰────────────────╯
 
 # ╔══════════════════════════════════════════════╗
 # ║  ✦ includes/handle/handleCommandEvent.js
